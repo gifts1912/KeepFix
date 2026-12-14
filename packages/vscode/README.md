@@ -26,7 +26,7 @@ npx -y keepfix-mcp@latest install --cursor
 npx -y keepfix-mcp@latest install --claude
 ```
 
-7 天免登录免费试用，之后 KeepFix Pro 终身一次买断 ¥29.9 / $15（多端通用，100% 本机运行不传源码）。
+KeepFix Pro 为订阅：国内连续包月 ¥3.9 / 月，海外连续包年 $19.9 / year；新用户免费试用 7 天（登录并签约后开始，试用期内不扣费，可随时取消）。多端通用，100% 本机运行不传源码。
 
 ---
 

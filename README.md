@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/keepfix.html"><strong>产品主页</strong></a> · <a href="https://www.zhiyuanv.com/software.html#keepfix"><strong>Pro 终身买断</strong></a>
+    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/keepfix.html"><strong>产品主页</strong></a> · <a href="https://www.zhiyuanv.com/software.html#keepfix"><strong>开通 Pro</strong></a>
   </p>
 
   <p>
@@ -87,7 +87,7 @@ pre-commit:
 - 已隔离注释、字符串、日志字面量、顶部 `import` 与未调用兄弟函数的伪匹配；但若**同一个函数体内部**原本就有两处完全相同的表达式，仅删掉其中一处仍可能被另一处满足。
 - 100% 本机运行，绝不上传任何源码或 Git 历史。
 
-免登录免费试用 7 天，之后 KeepFix Pro 一次买断 ¥29.9 / \$15（不限设备数，无订阅续费）。
+KeepFix Pro 为订阅：国内连续包月 ¥3.9 / 月（微信支付），海外连续包年 \$19.9 / year（银行卡），不限设备数。新用户免费试用 7 天：登录并签约自动续费（或填卡）当天不扣费，7 天后才扣首期，试用期内取消不花钱；可随时取消，取消后用到已付费的周期结束。此前已买断的用户权益不变，永久有效。
 
 ---
 
@@ -143,4 +143,4 @@ Or install the native `.husky` / Git hook in one line: `npx -y keepfix-mcp@lates
 - Byte-level masking isolates strings, comments, imports, and uncalled sibling methods, though an identical duplicate expression *inside the exact same function body* can still mask a partial deletion.
 - Runs 100% locally; zero source code is uploaded.
 
-7-day free trial, then KeepFix Pro: one-time ¥29.9 / \$15, unlimited devices. https://zhiyuanv.com/keepfix.html
+KeepFix Pro is a subscription: ¥3.9 / month in mainland China (WeChat Pay) or \$19.9 / year elsewhere (card), unlimited devices. New subscribers get a 7-day free trial: sign in and confirm auto-renewal (or enter a card), nothing is charged until day 7, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period. Earlier one-time purchases remain valid forever. https://zhiyuanv.com/keepfix.html
