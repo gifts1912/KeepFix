@@ -6,4 +6,4 @@ This directory is the pure declarative Skill package for the Claude Official Plu
 
 ## Documentation & Interactive Guard Panel
 
-See https://zhiyuanv.com/keepfix.html and https://github.com/zhiyuanvision-lang/KeepFix for full documentation, IDE & host integrations, and interactive guard panel setup.
+See https://zhiyuanv.com/keepfix.html and https://github.com/gifts1912/KeepFix for full documentation, IDE & host integrations, and interactive guard panel setup.

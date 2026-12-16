@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/KeepFix/main/packages/vscode/images/icon.png" width="84" height="84" alt="KeepFix Logo" />
+  <img src="https://raw.githubusercontent.com/gifts1912/KeepFix/main/packages/vscode/images/icon.png" width="84" height="84" alt="KeepFix Logo" />
   <h1>AI Refactor &amp; Regression Guard · KeepFix</h1>
   <p><strong>AI代码重构防回归与Bug修复保护——守护每一处历史边缘 Bug 修复不被智能体顺手误删或颠倒顺序</strong></p>
   <p><em>Keep every bug fix alive: mine surviving Git bugfixes, warn coding agents before edits, and catch deleted or inverted guards inline</em></p>
@@ -54,8 +54,8 @@ dsh plugin --profile web add dsh-keepfix
 | :--- | :--- |
 | **VS Code / Cursor / Windsurf / TRAE** | 扩展市场搜索 **`KeepFix`** 安装（`inkmap.keepfix-vscode`），或从 GitHub Releases 下载 `.vsix` |
 | **Claude Code（完整本地钩子 + MCP + 面板）** | `npx -y keepfix-mcp@latest install --claude` |
-| **Claude 官方插件目录（纯声明技能）** | `/plugin marketplace add zhiyuanvision-lang/KeepFix` |
-| **OpenAI Codex / ChatGPT** | `codex plugin marketplace add zhiyuanvision-lang/KeepFix` 或在 `chatgpt.com/plugins` 上传 Release 中的 `keepfix-chatgpt-plugin.zip` |
+| **Claude 官方插件目录（纯声明技能）** | `/plugin marketplace add gifts1912/KeepFix` |
+| **OpenAI Codex / ChatGPT** | `codex plugin marketplace add gifts1912/KeepFix` 或在 `chatgpt.com/plugins` 上传 Release 中的 `keepfix-chatgpt-plugin.zip` |
 | **Google Antigravity** | 解压 GitHub Release 中的 `keepfix-antigravity-<版本>.zip` 并运行 `node install.mjs` |
 | **DeepSeek Harness** | `dsh plugin --profile web add dsh-keepfix`（工具栏实时显示破损告警角标） |
 | **Git `pre-commit` 本地门禁** | `npx -y keepfix-mcp@latest install --git-hook` |
@@ -144,3 +144,13 @@ Or install the native `.husky` / Git hook in one line: `npx -y keepfix-mcp@lates
 - Runs 100% locally; zero source code is uploaded.
 
 KeepFix Pro is a subscription: ¥3.9 / month in mainland China (WeChat Pay) or \$19.9 / year elsewhere (card), unlimited devices. New subscribers get a 7-day free trial: sign in and confirm auto-renewal (or enter a card), nothing is charged until day 7, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period. Earlier one-time purchases remain valid forever. https://zhiyuanv.com/keepfix.html
+
+---
+
+## More Local-First Tools by Zhiyuan Vision
+
+- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
+- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
+- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
+- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
+
