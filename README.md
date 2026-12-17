@@ -87,7 +87,9 @@ pre-commit:
 - 已隔离注释、字符串、日志字面量、顶部 `import` 与未调用兄弟函数的伪匹配；但若**同一个函数体内部**原本就有两处完全相同的表达式，仅删掉其中一处仍可能被另一处满足。
 - 100% 本机运行，绝不上传任何源码或 Git 历史。
 
-KeepFix Pro 为订阅：国内连续包月 ¥3.9 / 月（微信支付），海外连续包年 \$19.9 / year（银行卡），不限设备数。新用户免费试用 7 天：登录并签约自动续费（或填卡）当天不扣费，7 天后才扣首期，试用期内取消不花钱；可随时取消，取消后用到已付费的周期结束。此前已买断的用户权益不变，永久有效。
+不用登录就能免费用 5 次：一个项目算一次，同一个项目两小时内不重复算，内置演示不算。用完后在新的项目里使用需要 KeepFix Pro。
+
+KeepFix Pro 为一次买断终身有效：国内 ¥19.9（微信支付，购后 7 天内无理由全额退款），海外 \$5（银行卡，购后 7 天内无理由全额退款），不限设备数，无自动续费。
 
 ---
 
@@ -143,14 +145,6 @@ Or install the native `.husky` / Git hook in one line: `npx -y keepfix-mcp@lates
 - Byte-level masking isolates strings, comments, imports, and uncalled sibling methods, though an identical duplicate expression *inside the exact same function body* can still mask a partial deletion.
 - Runs 100% locally; zero source code is uploaded.
 
-KeepFix Pro is a subscription: ¥3.9 / month in mainland China (WeChat Pay) or \$19.9 / year elsewhere (card), unlimited devices. New subscribers get a 7-day free trial: sign in and confirm auto-renewal (or enter a card), nothing is charged until day 7, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period. Earlier one-time purchases remain valid forever. https://zhiyuanv.com/keepfix.html
+KeepFix is free for your first 5 projects, without sign-in. Everything done on the same project within two hours is one use, and the built-in demo never counts. After that, a new project needs KeepFix Pro.
 
----
-
-## More Local-First Tools by Zhiyuan Vision
-
-- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
-- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
-- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
-- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
-
+KeepFix Pro is a one-time lifetime purchase: ¥19.9 in mainland China (WeChat Pay, 7-day full refund) or \$5 elsewhere (card, 7-day full refund), unlimited devices, no subscription. https://zhiyuanv.com/keepfix.html
