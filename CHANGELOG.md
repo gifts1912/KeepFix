@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-18)
+
+- Fixed: a suggestion card could show through the open account panel.
+- Suggestions of other Yunfan tools now come from the server and only appear at a pause: right after you finish something, or once a result has been on screen for a while. Never while you are typing or a dialog is open. The card is smaller, uses the host's light or dark colours, and its menu has "Don't recommend this product".
+- The account panel lists "More tools", and stays inside the window in narrow panels.
+- DeepSeek Harness: the plugin now updates itself when a new version is out; elsewhere a small note says a newer version is available.
+- Paying by card: the card form opens inside the panel, and the buy button is always in view.
+
 ## 0.1.10 (2026-12-18)
 
 - Brings the fixes first published for DeepSeek Harness in 0.1.9 to VS Code, Cursor, Open VSX and the MCP server: an alert now clears by itself once the fix is restored in a subfolder.
