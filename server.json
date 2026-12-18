@@ -3,11 +3,11 @@
   "name": "com.zhiyuanv/keepfix",
   "title": "AI Refactor & Regression Guard · KeepFix",
   "description": "AI refactor & regression guard: stop coding agents from deleting old bug fixes during refactors.",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "websiteUrl": "https://zhiyuanv.com/keepfix.html",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/gifts1912/KeepFix/main/packages/vscode/images/icon.png",
+      "src": "https://raw.githubusercontent.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix/main/packages/vscode/images/icon.png",
       "mimeType": "image/png",
       "sizes": [
         "128x128"
@@ -15,14 +15,14 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/gifts1912/KeepFix",
+    "url": "https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix",
     "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "keepfix-mcp",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "transport": {
         "type": "stdio"
       },

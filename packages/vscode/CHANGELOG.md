@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.9 (2026-12-18)
+
+- Fixed: an alert stayed in the open panel after the fix was restored in a subfolder. The panel now updates by itself.
+- Fixed: in DeepSeek Harness, some text appeared in Chinese when the interface was set to English.
+- DeepSeek Harness: after KeepFix has helped, it may ask once whether you want to star it on GitHub, and once more later if you chose "Later". Nothing is asked again after that.
+- The public repository is now `gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix`; old links redirect.
+
 ## 0.1.8 (2026-12-17)
 
 - Fixed: the KeepFix panel did not open in newer DeepSeek Harness versions (0.3.0 and its previews).
