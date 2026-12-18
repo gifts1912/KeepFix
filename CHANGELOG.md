@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-18)
+
+- Brings the fixes first published for DeepSeek Harness in 0.1.9 to VS Code, Cursor, Open VSX and the MCP server: an alert now clears by itself once the fix is restored in a subfolder.
+
 ## 0.1.9 (2026-12-18)
 
 - Fixed: an alert stayed in the open panel after the fix was restored in a subfolder. The panel now updates by itself.
